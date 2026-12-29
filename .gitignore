@@ -1,4 +1,11 @@
 # Reports list weak accounts. Never commit them.
 output/
+site/data/results.js
+exceptions.json
 *.html
 *.csv
+!site/index.html
+
+# Design tool working files
+.impeccable/
+PRODUCT.md

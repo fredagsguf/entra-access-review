@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Review Entra ID accounts that look stale, lack MFA or hold permanent admin roles.">
+  <title>Entra access review</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%2312291f'/%3E%3Ccircle cx='5.5' cy='8' r='2.5' fill='none' stroke='%23dcb364' stroke-width='2'/%3E%3Cpath d='M8 8h6' stroke='%23ff9166' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#queue">Skip to the accounts</a>
+
+  <header class="top">
+    <div>
+      <h1>Access review <span id="mock" class="mock" hidden>Mock</span></h1>
+      <p id="scope"></p>
+      <p id="demo-note" class="demo-note" hidden>No Entra tenant is connected, so this is a mock review of a made-up company. Your decisions stay in this browser.</p>
+    </div>
+    <div class="top-actions">
+      <button type="button" id="theme" class="btn quiet"></button>
+      <button type="button" id="reset" class="btn quiet">Clear decisions</button>
+      <button type="button" id="export" class="btn">Export CSV</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="checks" aria-labelledby="checks-title">
+      <div class="checks-head">
+        <h2 id="checks-title">Checks</h2>
+        <p id="licence"></p>
+        <label id="preview" class="preview" hidden>
+          <span>Preview licence</span>
+          <select id="preview-licence">
+            <option value="P2">Entra ID P2</option>
+            <option value="P1">Entra ID P1</option>
+            <option value="Free">Entra ID Free</option>
+          </select>
+        </label>
+      </div>
+      <div class="check-list" id="check-list" role="group" aria-labelledby="checks-title"></div>
+    </section>
+
+    <section class="queue" id="queue" aria-labelledby="queue-title" tabindex="-1">
+      <div class="queue-head">
+        <h2 id="queue-title"></h2>
+        <progress id="progress" aria-labelledby="queue-title"></progress>
+        <div class="filters">
+          <label class="search">
+            <span>Search</span>
+            <input type="search" id="search" placeholder="Name, title or role" autocomplete="off">
+          </label>
+          <label>
+            <span>Show</span>
+            <select id="status">
+              <option value="open">To review</option>
+              <option value="done">Decided</option>
+              <option value="">Everything</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="axis row-grid" id="axis" aria-hidden="true">
+        <span>Account</span>
+        <span class="months" id="months"></span>
+        <span>Severity</span>
+      </div>
+      <ol id="list"></ol>
+      <div id="empty" class="empty" hidden></div>
+      <ul class="key" id="key" aria-hidden="true">
+        <li><i class="strip-key in"></i>Last successful sign-in</li>
+        <li><i class="strip-key late"></i>Past the limit</li>
+        <li><i class="strip-key new"></i>Created, never signed in</li>
+        <li><i class="strip-key failed"></i>Failed attempt</li>
+      </ul>
+    </section>
+
+    <section class="detail" id="detail" aria-label="Selected account" tabindex="-1"></section>
+  </main>
+
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+  <noscript><p class="demo-note">This page needs JavaScript to show the findings.</p></noscript>
+
+  <script src="data/demo.js"></script>
+  <!-- Results from a real tenant. Ignored by Git, and missing in the public demo. -->
+  <script src="data/results.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
