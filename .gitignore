@@ -1,0 +1,4 @@
+# Reports list weak accounts. Never commit them.
+output/
+*.html
+*.csv

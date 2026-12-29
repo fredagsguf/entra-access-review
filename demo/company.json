@@ -1,0 +1,641 @@
+{
+  "company": "Havbrise Freight (fictional)",
+  "reviewDate": "2026-12-29T12:00:00Z",
+  "users": [
+    {
+      "id": "u01",
+      "displayName": "Mette Holm",
+      "userPrincipalName": "mette.holm@havbrise.example",
+      "jobTitle": "Chief Executive Officer",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2021-03-30T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-28T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-28T12:00:00Z"
+      }
+    },
+    {
+      "id": "u02",
+      "displayName": "Jonas Kvist",
+      "userPrincipalName": "jonas.kvist@havbrise.example",
+      "jobTitle": "IT Manager",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2021-10-16T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-29T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-29T12:00:00Z"
+      }
+    },
+    {
+      "id": "u03",
+      "displayName": "Sara Lindqvist",
+      "userPrincipalName": "sara.lindqvist@havbrise.example",
+      "jobTitle": "System Administrator",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2022-11-20T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-28T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-28T12:00:00Z"
+      }
+    },
+    {
+      "id": "u04",
+      "displayName": "Emil Brandt",
+      "userPrincipalName": "emil.brandt@havbrise.example",
+      "jobTitle": "System Administrator",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2022-05-04T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-05-29T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-05-29T12:00:00Z"
+      }
+    },
+    {
+      "id": "u05",
+      "displayName": "Amina Yusuf",
+      "userPrincipalName": "amina.yusuf@havbrise.example",
+      "jobTitle": "Security Analyst",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-10-20T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-27T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-27T12:00:00Z"
+      }
+    },
+    {
+      "id": "u06",
+      "displayName": "Peter Aagaard",
+      "userPrincipalName": "peter.aagaard@havbrise.example",
+      "jobTitle": "Finance Director",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2021-07-08T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-26T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-26T12:00:00Z"
+      }
+    },
+    {
+      "id": "u07",
+      "displayName": "Freja Damgaard",
+      "userPrincipalName": "freja.damgaard@havbrise.example",
+      "jobTitle": "Accountant",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-07-12T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-25T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-25T12:00:00Z"
+      }
+    },
+    {
+      "id": "u08",
+      "displayName": "Oliver Stenberg",
+      "userPrincipalName": "oliver.stenberg@havbrise.example",
+      "jobTitle": "Accountant",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-18T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-28T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-28T12:00:00Z"
+      }
+    },
+    {
+      "id": "u09",
+      "displayName": "Lucas Friis",
+      "userPrincipalName": "lucas.friis@havbrise.example",
+      "jobTitle": "Warehouse Lead",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2023-06-08T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-09-30T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-09-30T12:00:00Z"
+      }
+    },
+    {
+      "id": "u10",
+      "displayName": "Ida Nyborg",
+      "userPrincipalName": "ida.nyborg@havbrise.example",
+      "jobTitle": "Warehouse Lead",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2023-12-25T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-10-01T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-10-01T12:00:00Z"
+      }
+    },
+    {
+      "id": "u11",
+      "displayName": "Tomasz Zielinski",
+      "userPrincipalName": "tomasz.zielinski@havbrise.example",
+      "jobTitle": "Forklift Operator",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2025-01-28T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-27T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-08-19T12:00:00Z"
+      }
+    },
+    {
+      "id": "u12",
+      "displayName": "Clara Mohr",
+      "userPrincipalName": "clara.mohr@havbrise.example",
+      "jobTitle": "Sales Manager",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2023-07-28T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-27T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-27T12:00:00Z"
+      }
+    },
+    {
+      "id": "u13",
+      "displayName": "Noah Winther",
+      "userPrincipalName": "noah.winther@havbrise.example",
+      "jobTitle": "Sales Representative",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2025-11-24T12:00:00Z",
+      "signInActivity": null
+    },
+    {
+      "id": "u14",
+      "displayName": "Laura Bek",
+      "userPrincipalName": "laura.bek@havbrise.example",
+      "jobTitle": "Sales Representative",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-12-20T12:00:00Z",
+      "signInActivity": null
+    },
+    {
+      "id": "u15",
+      "displayName": "Viktor Dahl",
+      "userPrincipalName": "viktor.dahl@havbrise.example",
+      "jobTitle": "Former Dispatcher",
+      "userType": "Member",
+      "accountEnabled": false,
+      "createdDateTime": "2022-08-12T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-03-03T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-03-03T12:00:00Z"
+      }
+    },
+    {
+      "id": "u16",
+      "displayName": "Nadia Rahman",
+      "userPrincipalName": "nadia.rahman@havbrise.example",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2025-07-07T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-28T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-28T12:00:00Z"
+      }
+    },
+    {
+      "id": "u17",
+      "displayName": "Anton Skov",
+      "userPrincipalName": "anton.skov@havbrise.example",
+      "jobTitle": "Dispatcher",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2025-09-05T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-23T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-23T12:00:00Z"
+      }
+    },
+    {
+      "id": "u18",
+      "displayName": "Hanna Eklund",
+      "userPrincipalName": "hanna.eklund@havbrise.example",
+      "jobTitle": "HR Partner",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-04-23T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-26T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-26T12:00:00Z"
+      }
+    },
+    {
+      "id": "u19",
+      "displayName": "Magnus Toft",
+      "userPrincipalName": "magnus.toft@havbrise.example",
+      "jobTitle": "Customs Specialist",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2021-05-19T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-14T12:00:00Z",
+        "lastSuccessfulSignInDateTime": null
+      }
+    },
+    {
+      "id": "u20",
+      "displayName": "Sofie Ravn",
+      "userPrincipalName": "sofie.ravn@havbrise.example",
+      "jobTitle": "Marketing Lead",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-11-29T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-17T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-17T12:00:00Z"
+      }
+    },
+    {
+      "id": "u21",
+      "displayName": "Mikkel Juhl",
+      "userPrincipalName": "mikkel.juhl@havbrise.example",
+      "jobTitle": "Driver",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-01-13T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-09T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-09T12:00:00Z"
+      }
+    },
+    {
+      "id": "u22",
+      "displayName": "Elena Petrova",
+      "userPrincipalName": "elena.petrova@havbrise.example",
+      "jobTitle": "Driver",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-02-02T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-21T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-21T12:00:00Z"
+      }
+    },
+    {
+      "id": "u23",
+      "displayName": "William Krogh",
+      "userPrincipalName": "william.krogh@havbrise.example",
+      "jobTitle": "Service Desk Analyst",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2025-04-28T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-29T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-29T12:00:00Z"
+      }
+    },
+    {
+      "id": "u24",
+      "displayName": "Agnes Vinter",
+      "userPrincipalName": "agnes.vinter@havbrise.example",
+      "jobTitle": "Service Desk Analyst",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-03-14T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-28T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-28T12:00:00Z"
+      }
+    },
+    {
+      "id": "u25",
+      "displayName": "Oscar Lund",
+      "userPrincipalName": "oscar.lund@havbrise.example",
+      "jobTitle": "Parental leave cover",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2026-05-03T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-24T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-24T12:00:00Z"
+      }
+    },
+    {
+      "id": "u26",
+      "displayName": "Isabella Moreno",
+      "userPrincipalName": "isabella.moreno@havbrise.example",
+      "jobTitle": "Procurement",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2024-08-11T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-27T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-27T12:00:00Z"
+      }
+    },
+    {
+      "id": "u27",
+      "displayName": "Break Glass 01",
+      "userPrincipalName": "breakglass01@havbrise.example",
+      "jobTitle": "Emergency access",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2022-01-24T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-11-29T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-11-29T12:00:00Z"
+      }
+    },
+    {
+      "id": "u28",
+      "displayName": "Johan Berg (Auditor)",
+      "userPrincipalName": "johan.berg@havbrise.example",
+      "jobTitle": "External auditor",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2025-11-14T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-06-22T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-06-22T12:00:00Z"
+      }
+    },
+    {
+      "id": "u29",
+      "displayName": "Priya Nair (Consultant)",
+      "userPrincipalName": "priya.nair@havbrise.example",
+      "jobTitle": "External consultant",
+      "userType": "Guest",
+      "accountEnabled": true,
+      "createdDateTime": "2026-08-01T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-22T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-22T12:00:00Z"
+      }
+    },
+    {
+      "id": "u30",
+      "displayName": "Karl Munk",
+      "userPrincipalName": "karl.munk@havbrise.example",
+      "jobTitle": "Fleet Planner",
+      "userType": "Member",
+      "accountEnabled": true,
+      "createdDateTime": "2023-01-09T12:00:00Z",
+      "signInActivity": {
+        "lastSignInDateTime": "2026-12-13T12:00:00Z",
+        "lastSuccessfulSignInDateTime": "2026-12-13T12:00:00Z"
+      }
+    }
+  ],
+  "mfaRegistration": [
+    {
+      "id": "u01",
+      "userPrincipalName": "mette.holm@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u02",
+      "userPrincipalName": "jonas.kvist@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u03",
+      "userPrincipalName": "sara.lindqvist@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u04",
+      "userPrincipalName": "emil.brandt@havbrise.example",
+      "isMfaRegistered": false,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u05",
+      "userPrincipalName": "amina.yusuf@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u06",
+      "userPrincipalName": "peter.aagaard@havbrise.example",
+      "isMfaRegistered": false,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u07",
+      "userPrincipalName": "freja.damgaard@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u08",
+      "userPrincipalName": "oliver.stenberg@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u09",
+      "userPrincipalName": "lucas.friis@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u10",
+      "userPrincipalName": "ida.nyborg@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u11",
+      "userPrincipalName": "tomasz.zielinski@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u12",
+      "userPrincipalName": "clara.mohr@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u13",
+      "userPrincipalName": "noah.winther@havbrise.example",
+      "isMfaRegistered": false,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u14",
+      "userPrincipalName": "laura.bek@havbrise.example",
+      "isMfaRegistered": false,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u16",
+      "userPrincipalName": "nadia.rahman@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u17",
+      "userPrincipalName": "anton.skov@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u18",
+      "userPrincipalName": "hanna.eklund@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u19",
+      "userPrincipalName": "magnus.toft@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u20",
+      "userPrincipalName": "sofie.ravn@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u21",
+      "userPrincipalName": "mikkel.juhl@havbrise.example",
+      "isMfaRegistered": false,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u22",
+      "userPrincipalName": "elena.petrova@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u23",
+      "userPrincipalName": "william.krogh@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u24",
+      "userPrincipalName": "agnes.vinter@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u26",
+      "userPrincipalName": "isabella.moreno@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u27",
+      "userPrincipalName": "breakglass01@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u28",
+      "userPrincipalName": "johan.berg@havbrise.example",
+      "isMfaRegistered": false,
+      "isMfaCapable": false
+    },
+    {
+      "id": "u29",
+      "userPrincipalName": "priya.nair@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    },
+    {
+      "id": "u30",
+      "userPrincipalName": "karl.munk@havbrise.example",
+      "isMfaRegistered": true,
+      "isMfaCapable": true
+    }
+  ],
+  "roleAssignments": [
+    {
+      "id": "a01",
+      "principalId": "u27",
+      "principalDisplayName": "Break Glass 01",
+      "principalType": "user",
+      "roleName": "Global Administrator",
+      "assignmentType": "Assigned",
+      "endDateTime": null
+    },
+    {
+      "id": "a02",
+      "principalId": "u04",
+      "principalDisplayName": "Emil Brandt",
+      "principalType": "user",
+      "roleName": "Global Administrator",
+      "assignmentType": "Assigned",
+      "endDateTime": null
+    },
+    {
+      "id": "a03",
+      "principalId": "u02",
+      "principalDisplayName": "Jonas Kvist",
+      "principalType": "user",
+      "roleName": "Global Administrator",
+      "assignmentType": "Activated",
+      "endDateTime": "2026-12-29T18:00:00Z"
+    },
+    {
+      "id": "a04",
+      "principalId": "u03",
+      "principalDisplayName": "Sara Lindqvist",
+      "principalType": "user",
+      "roleName": "Exchange Administrator",
+      "assignmentType": "Assigned",
+      "endDateTime": null
+    },
+    {
+      "id": "a05",
+      "principalId": "u03",
+      "principalDisplayName": "Sara Lindqvist",
+      "principalType": "user",
+      "roleName": "SharePoint Administrator",
+      "assignmentType": "Assigned",
+      "endDateTime": null
+    },
+    {
+      "id": "a06",
+      "principalId": "u05",
+      "principalDisplayName": "Amina Yusuf",
+      "principalType": "user",
+      "roleName": "Security Reader",
+      "assignmentType": "Assigned",
+      "endDateTime": "2027-02-27T12:00:00Z"
+    },
+    {
+      "id": "a07",
+      "principalId": "g01",
+      "principalDisplayName": "Tier 1 Support",
+      "principalType": "group",
+      "roleName": "Helpdesk Administrator",
+      "assignmentType": "Assigned",
+      "endDateTime": null
+    },
+    {
+      "id": "a08",
+      "principalId": "s01",
+      "principalDisplayName": "Backup Automation",
+      "principalType": "servicePrincipal",
+      "roleName": "Directory Readers",
+      "assignmentType": "Assigned",
+      "endDateTime": null
+    }
+  ],
+  "exceptions": [
+    {
+      "principalId": "u27",
+      "check": "PermanentAdmin",
+      "reason": "Emergency access account, reviewed every quarter"
+    }
+  ]
+}
